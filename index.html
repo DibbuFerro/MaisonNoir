@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAISON NOIR — Alta Peluquería</title>
+  <meta name="description" content="Alta peluquería de lujo en Buenos Aires. El arte de la perfección en cada corte.">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@200;300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ░░ CURSOR ░░ -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ░░ PRELOADER ░░ -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <span class="preloader-script">Maison</span>
+      <span class="preloader-serif">NOIR</span>
+      <div class="preloader-bar"><div class="preloader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container-xl">
+      <a class="navbar-brand-logo" href="#inicio">
+        <span class="brand-script">Maison</span>
+        <span class="brand-serif">NOIR</span>
+      </a>
+      <button class="navbar-toggler-custom" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link-custom" href="#servicios">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link-custom" href="#nosotros">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link-custom" href="#galeria">Galería</a></li>
+          <li class="nav-item"><a class="nav-link-custom" href="#equipo">Equipo</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn-nav-reservar" href="#reservar">Reservar</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ░░ HERO ░░ -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <img
+        src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1920&q=85"
+        alt="Interior Maison Noir"
+        class="hero-bg-img"
+        loading="eager"
+      >
+      <div class="hero-overlay"></div>
+      <div class="hero-noise"></div>
+    </div>
+
+    <div class="container-xl hero-container">
+      <div class="row align-items-center min-vh-100">
+        <div class="col-lg-9 col-xl-7">
+          <div class="hero-eyebrow" id="heroEyebrow">
+            <span class="eyebrow-line"></span>
+            <span class="eyebrow-label">Alta Peluquería · Buenos Aires</span>
+          </div>
+          <h1 class="hero-title" id="heroTitle">
+            <em class="title-script" id="heroScript">El arte</em>
+            <span class="title-block" id="heroBlock1">DE LA</span>
+            <span class="title-block title-gold" id="heroBlock2">PERFECCIÓN</span>
+          </h1>
+          <p class="hero-sub" id="heroSub">
+            Donde el ritual del cuidado personal se convierte<br class="d-none d-md-block"> en una experiencia de lujo incomparable.
+          </p>
+          <div class="hero-actions" id="heroActions">
+            <a href="#reservar" class="btn-gold">
+              <span>Reservar Turno</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+            <a href="#servicios" class="btn-outline-g">
+              <span>Ver Servicios</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-hint" id="scrollHint">
+      <span class="scroll-hint-label">Scroll</span>
+      <div class="scroll-hint-track"><div class="scroll-hint-thumb"></div></div>
+    </div>
+
+    <!-- Hero stats bar -->
+    <div class="hero-stats-bar">
+      <div class="container-xl">
+        <div class="hero-stats-inner">
+          <div class="hstat">
+            <span class="hstat-num">12</span>
+            <span class="hstat-lbl">Años</span>
+          </div>
+          <div class="hstat-sep"></div>
+          <div class="hstat">
+            <span class="hstat-num">8K+</span>
+            <span class="hstat-lbl">Clientes</span>
+          </div>
+          <div class="hstat-sep"></div>
+          <div class="hstat">
+            <span class="hstat-num">24</span>
+            <span class="hstat-lbl">Premios</span>
+          </div>
+          <div class="hstat-sep"></div>
+          <div class="hstat">
+            <span class="hstat-num">8</span>
+            <span class="hstat-lbl">Artistas</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ MARQUEE ░░ -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <div class="marquee-content" aria-hidden="true">
+        <span>Alta Peluquería</span>
+        <span class="mdot">◆</span>
+        <span>Buenos Aires</span>
+        <span class="mdot">◆</span>
+        <span>Est. 2012</span>
+        <span class="mdot">◆</span>
+        <span>Maison Noir</span>
+        <span class="mdot">◆</span>
+        <span>Luxury Grooming</span>
+        <span class="mdot">◆</span>
+        <span>Expertos en imagen</span>
+        <span class="mdot">◆</span>
+        <span>Alta Peluquería</span>
+        <span class="mdot">◆</span>
+        <span>Buenos Aires</span>
+        <span class="mdot">◆</span>
+        <span>Est. 2012</span>
+        <span class="mdot">◆</span>
+        <span>Maison Noir</span>
+        <span class="mdot">◆</span>
+        <span>Luxury Grooming</span>
+        <span class="mdot">◆</span>
+        <span>Expertos en imagen</span>
+        <span class="mdot">◆</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ░░ PHILOSOPHY ░░ -->
+  <section class="philosophy-sec">
+    <div class="container-xl">
+      <div class="row justify-content-center">
+        <div class="col-lg-7 text-center" data-aos="fade-up" data-aos-duration="900">
+          <span class="eyebrow-tag">Nuestra Filosofía</span>
+          <blockquote class="philosophy-quote">
+            "Cada corte es una obra de arte.<br>Cada cliente, un lienzo único."
+          </blockquote>
+          <p class="philosophy-body">
+            En Maison Noir creemos que el cuidado personal es un acto de confianza. Combinamos técnicas artesanales con los productos más exclusivos del mundo para ofrecerte una experiencia verdaderamente transformadora.
+          </p>
+          <div class="philosophy-sig">— Jean-Marc Duval, Fundador</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ SERVICES ░░ -->
+  <section class="services-sec" id="servicios">
+    <div class="container-xl">
+      <div class="sec-header" data-aos="fade-up">
+        <span class="eyebrow-tag">Lo que ofrecemos</span>
+        <h2 class="sec-title">Nuestros <em>Servicios</em></h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="row g-4 mt-1">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+          <div class="svc-card">
+            <div class="svc-icon-wrap"><i class="fas fa-cut"></i></div>
+            <h3 class="svc-name">Corte Premium</h3>
+            <p class="svc-desc">Corte de precisión personalizado con técnicas avanzadas y asesoramiento de imagen profesional.</p>
+            <div class="svc-foot">
+              <span class="svc-price">Desde $8.500</span>
+              <a href="#reservar" class="svc-link">Reservar <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="svc-glow"></div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+          <div class="svc-card">
+            <div class="svc-icon-wrap"><i class="fas fa-spa"></i></div>
+            <h3 class="svc-name">Afeitado Clásico</h3>
+            <p class="svc-desc">Ritual de afeitado tradicional con toalla caliente, aceites esenciales y navajas artesanales.</p>
+            <div class="svc-foot">
+              <span class="svc-price">Desde $6.000</span>
+              <a href="#reservar" class="svc-link">Reservar <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="svc-glow"></div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="240">
+          <div class="svc-card svc-card--featured">
+            <div class="svc-badge">VIP</div>
+            <div class="svc-icon-wrap"><i class="fas fa-crown"></i></div>
+            <h3 class="svc-name">Experiencia VIP</h3>
+            <p class="svc-desc">Sesión completa: corte, afeitado, tratamiento capilar y un whisky de cortesía en sala privada.</p>
+            <div class="svc-foot">
+              <span class="svc-price">Desde $18.000</span>
+              <a href="#reservar" class="svc-link">Reservar <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="svc-glow"></div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="320">
+          <div class="svc-card">
+            <div class="svc-icon-wrap"><i class="fas fa-magic"></i></div>
+            <h3 class="svc-name">Coloración</h3>
+            <p class="svc-desc">Coloración artística con técnicas modernas y productos de la más alta calidad europea.</p>
+            <div class="svc-foot">
+              <span class="svc-price">Desde $12.000</span>
+              <a href="#reservar" class="svc-link">Reservar <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="svc-glow"></div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+          <div class="svc-card">
+            <div class="svc-icon-wrap"><i class="fas fa-leaf"></i></div>
+            <h3 class="svc-name">Tratamiento Capilar</h3>
+            <p class="svc-desc">Hidratación profunda, queratina y tratamientos reconstructores con cosmética de lujo.</p>
+            <div class="svc-foot">
+              <span class="svc-price">Desde $10.000</span>
+              <a href="#reservar" class="svc-link">Reservar <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="svc-glow"></div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="480">
+          <div class="svc-card">
+            <div class="svc-icon-wrap"><i class="fas fa-gem"></i></div>
+            <h3 class="svc-name">Membresía Black</h3>
+            <p class="svc-desc">Plan mensual exclusivo con servicios ilimitados, productos de regalo y atención prioritaria.</p>
+            <div class="svc-foot">
+              <span class="svc-price">Consultar</span>
+              <a href="#reservar" class="svc-link">Consultar <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="svc-glow"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ ABOUT ░░ -->
+  <section class="about-sec" id="nosotros">
+    <div class="container-xl">
+      <div class="row align-items-center g-5">
+
+        <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+          <div class="about-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=85"
+              alt="Barbero en Maison Noir"
+              class="about-img-main"
+              loading="lazy"
+            >
+            <div class="about-img-accent">
+              <img
+                src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=500&q=80"
+                alt="Herramientas de barbería"
+                class="about-img-sec"
+                loading="lazy"
+              >
+            </div>
+            <div class="about-founded-badge">
+              <span class="badge-yr">2012</span>
+              <span class="badge-lbl">Fundado</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="150">
+          <div class="about-content">
+            <span class="eyebrow-tag">Nuestra Historia</span>
+            <h2 class="sec-title">Más de una década<br><em>de excelencia</em></h2>
+            <p class="about-text">
+              Maison Noir nació de una pasión por el arte del grooming y la convicción de que cada hombre merece sentirse impecable. Desde 2012, combinamos técnicas europeas con la calidez y estilo porteño.
+            </p>
+            <p class="about-text">
+              Nuestro equipo fue formado en las mejores academias de París, Londres y Milán, trayendo lo mejor del mundo a cada silla.
+            </p>
+            <ul class="about-features">
+              <li><i class="fas fa-check-circle"></i><span>Productos exclusivos importados</span></li>
+              <li><i class="fas fa-check-circle"></i><span>Técnicas de vanguardia internacional</span></li>
+              <li><i class="fas fa-check-circle"></i><span>Ambiente privado y exclusivo</span></li>
+              <li><i class="fas fa-check-circle"></i><span>Atención personalizada garantizada</span></li>
+            </ul>
+            <a href="#reservar" class="btn-gold mt-2">
+              <span>Conocernos más</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ GALLERY ░░ -->
+  <section class="gallery-sec" id="galeria">
+    <div class="container-xl">
+      <div class="sec-header text-center" data-aos="fade-up">
+        <span class="eyebrow-tag">Nuestro Trabajo</span>
+        <h2 class="sec-title">La <em>Galería</em></h2>
+        <div class="sec-line mx-auto"></div>
+      </div>
+    </div>
+
+    <div class="gallery-grid" data-aos="fade-up" data-aos-delay="150">
+      <div class="gitem gitem--large">
+        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=80" alt="Gallery" loading="lazy">
+        <div class="gitem-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gitem">
+        <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=600&q=80" alt="Gallery" loading="lazy">
+        <div class="gitem-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gitem">
+        <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=500&q=80" alt="Gallery" loading="lazy">
+        <div class="gitem-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gitem gitem--tall">
+        <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=600&q=80" alt="Gallery" loading="lazy">
+        <div class="gitem-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gitem">
+        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=85" alt="Gallery" loading="lazy">
+        <div class="gitem-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gitem">
+        <img src="https://images.unsplash.com/photo-1534297635766-a262cdcb8ee4?auto=format&fit=crop&w=600&q=80" alt="Gallery" loading="lazy">
+        <div class="gitem-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gitem">
+        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1920&q=85" alt="Gallery" loading="lazy">
+        <div class="gitem-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ TEAM ░░ -->
+  <section class="team-sec" id="equipo">
+    <div class="container-xl">
+      <div class="sec-header text-center" data-aos="fade-up">
+        <span class="eyebrow-tag">Los Artistas</span>
+        <h2 class="sec-title">Nuestro <em>Equipo</em></h2>
+        <div class="sec-line mx-auto"></div>
+      </div>
+
+      <div class="row g-4 mt-1 justify-content-center">
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="80">
+          <div class="team-card">
+            <div class="team-img-wrap">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=80" alt="Jean-Marc Duval" loading="lazy">
+              <div class="team-overlay">
+                <p>Fundador y director creativo. Formado en París con más de 20 años en alta peluquería.</p>
+                <div class="team-socials">
+                  <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                  <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="team-info">
+              <h4 class="team-name">Jean-Marc Duval</h4>
+              <span class="team-role">Fundador & Director Creativo</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="160">
+          <div class="team-card">
+            <div class="team-img-wrap">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=80" alt="Alejandro Ríos" loading="lazy">
+              <div class="team-overlay">
+                <p>Especialista en coloración moderna. Premio al Mejor Colorista Argentino 2023.</p>
+                <div class="team-socials">
+                  <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                  <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="team-info">
+              <h4 class="team-name">Alejandro Ríos</h4>
+              <span class="team-role">Master Colorista</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="240">
+          <div class="team-card">
+            <div class="team-img-wrap">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=500&q=80" alt="Valentina Cruz" loading="lazy">
+              <div class="team-overlay">
+                <p>Especialista en tratamientos capilares de lujo. Formada en Milán.</p>
+                <div class="team-socials">
+                  <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                  <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="team-info">
+              <h4 class="team-name">Valentina Cruz</h4>
+              <span class="team-role">Senior Stylist</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="320">
+          <div class="team-card">
+            <div class="team-img-wrap">
+              <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=500&q=80" alt="Marco Ferretti" loading="lazy">
+              <div class="team-overlay">
+                <p>Maestro barbero italiano con 15 años en los mejores salones de Roma y Buenos Aires.</p>
+                <div class="team-socials">
+                  <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                  <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="team-info">
+              <h4 class="team-name">Marco Ferretti</h4>
+              <span class="team-role">Maestro Barbero</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ TESTIMONIALS ░░ -->
+  <section class="testi-sec">
+    <div class="container-xl">
+      <div class="sec-header text-center" data-aos="fade-up">
+        <span class="eyebrow-tag">Testimonios</span>
+        <h2 class="sec-title">Lo que dicen <em>nuestros clientes</em></h2>
+        <div class="sec-line mx-auto"></div>
+      </div>
+
+      <div class="swiper testi-swiper" data-aos="fade-up" data-aos-delay="150">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide">
+            <div class="testi-card">
+              <div class="testi-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testi-text">"La experiencia más refinada que he tenido en una peluquería. El nivel de atención al detalle es simplemente extraordinario. Mi mejor corte en 10 años."</p>
+              <div class="testi-author">
+                <img src="https://picsum.photos/seed/rmc1/64/64" alt="Rodrigo Méndez" loading="lazy">
+                <div>
+                  <span class="testi-name">Rodrigo Méndez</span>
+                  <span class="testi-title">CEO, Grupo Méndez</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="testi-card">
+              <div class="testi-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testi-text">"Desde que descubrí Maison Noir no puedo ir a otro lugar. El ambiente, el trato, los productos… todo es de otro nivel. El whisky de bienvenida es el toque perfecto."</p>
+              <div class="testi-author">
+                <img src="https://picsum.photos/seed/sla2/64/64" alt="Santiago Larrea" loading="lazy">
+                <div>
+                  <span class="testi-name">Santiago Larrea</span>
+                  <span class="testi-title">Arquitecto</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="testi-card">
+              <div class="testi-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testi-text">"El afeitado clásico con navaja fue una experiencia reveladora. Toallas calientes, aromas increíbles y resultado impecable. Absolutamente recomendable."</p>
+              <div class="testi-author">
+                <img src="https://picsum.photos/seed/mbe3/64/64" alt="Martín Belaúnde" loading="lazy">
+                <div>
+                  <span class="testi-name">Martín Belaúnde</span>
+                  <span class="testi-title">Empresario</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="testi-card">
+              <div class="testi-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testi-text">"Vine por recomendación y quedé absolutamente impresionado. Jean-Marc supo exactamente qué corte necesitaba. Me salí sintiéndome diez años más joven."</p>
+              <div class="testi-author">
+                <img src="https://picsum.photos/seed/fal4/64/64" alt="Federico Altamura" loading="lazy">
+                <div>
+                  <span class="testi-name">Federico Altamura</span>
+                  <span class="testi-title">Director Financiero</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="swiper-pagination testi-pagination"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ STATS ░░ -->
+  <section class="stats-sec">
+    <div class="container-xl">
+      <div class="row g-4 text-center">
+        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="80">
+          <div class="stat-item">
+            <div class="stat-num-wrap">
+              <span class="stat-num" data-count="12">0</span><span class="stat-suf">+</span>
+            </div>
+            <p class="stat-lbl">Años de experiencia</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="160">
+          <div class="stat-item">
+            <div class="stat-num-wrap">
+              <span class="stat-num" data-count="8000">0</span><span class="stat-suf">+</span>
+            </div>
+            <p class="stat-lbl">Clientes satisfechos</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="240">
+          <div class="stat-item">
+            <div class="stat-num-wrap">
+              <span class="stat-num" data-count="24">0</span><span class="stat-suf"></span>
+            </div>
+            <p class="stat-lbl">Premios internacionales</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="320">
+          <div class="stat-item">
+            <div class="stat-num-wrap">
+              <span class="stat-num" data-count="8">0</span><span class="stat-suf"></span>
+            </div>
+            <p class="stat-lbl">Artistas de élite</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ BOOKING ░░ -->
+  <section class="booking-sec" id="reservar">
+    <div class="booking-bg">
+      <img
+        src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1920&q=80"
+        alt="Reservar turno"
+        class="booking-bg-img"
+        loading="lazy"
+      >
+      <div class="booking-overlay"></div>
+    </div>
+    <div class="container-xl">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 text-center" data-aos="fade-up">
+          <span class="eyebrow-tag eyebrow-tag--light">Reservas</span>
+          <h2 class="booking-title">Reserva tu <em>experiencia</em></h2>
+          <p class="booking-sub">Agenda tu cita en minutos. Confirmamos dentro de las próximas 2 horas.</p>
+
+          <div class="booking-form-card" data-aos="fade-up" data-aos-delay="180">
+            <form class="booking-form" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <input type="text" class="form-ctrl" placeholder="Tu nombre completo" required>
+                </div>
+                <div class="col-md-6">
+                  <input type="tel" class="form-ctrl" placeholder="Tu teléfono" required>
+                </div>
+                <div class="col-md-6">
+                  <select class="form-ctrl form-select-ctrl">
+                    <option value="" disabled selected>Seleccionar servicio</option>
+                    <option>Corte Premium</option>
+                    <option>Afeitado Clásico</option>
+                    <option>Experiencia VIP</option>
+                    <option>Coloración</option>
+                    <option>Tratamiento Capilar</option>
+                    <option>Membresía Black</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <input type="date" class="form-ctrl">
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn-gold btn-gold--full">
+                    <span>Solicitar Turno</span>
+                    <i class="fas fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <div class="booking-divider"><span>o contactanos directamente</span></div>
+          <a href="tel:+541155559999" class="booking-phone">
+            <i class="fas fa-phone-alt"></i>
+            +54 11 5555-9999
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container-xl">
+        <div class="row g-5">
+
+          <div class="col-lg-4">
+            <a class="footer-brand" href="#inicio">
+              <span class="brand-script">Maison</span>
+              <span class="brand-serif">NOIR</span>
+            </a>
+            <p class="footer-desc">Alta peluquería de lujo en Buenos Aires. El arte de la perfección, en cada detalle.</p>
+            <div class="footer-socials">
+              <a href="#" class="fsoc" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="fsoc" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="fsoc" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+              <a href="#" class="fsoc" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-2">
+            <h5 class="footer-hdg">Servicios</h5>
+            <ul class="footer-links">
+              <li><a href="#servicios">Corte Premium</a></li>
+              <li><a href="#servicios">Afeitado Clásico</a></li>
+              <li><a href="#servicios">Experiencia VIP</a></li>
+              <li><a href="#servicios">Coloración</a></li>
+              <li><a href="#servicios">Membresía Black</a></li>
+            </ul>
+          </div>
+
+          <div class="col-sm-6 col-lg-2">
+            <h5 class="footer-hdg">Navegación</h5>
+            <ul class="footer-links">
+              <li><a href="#nosotros">Nosotros</a></li>
+              <li><a href="#galeria">Galería</a></li>
+              <li><a href="#equipo">Equipo</a></li>
+              <li><a href="#reservar">Reservar</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4">
+            <h5 class="footer-hdg">Contacto</h5>
+            <div class="footer-contact">
+              <div class="fcon-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Av. Álvarez Thomas 2847, Palermo<br>Buenos Aires, Argentina</span>
+              </div>
+              <div class="fcon-item">
+                <i class="fas fa-clock"></i>
+                <span>Lun – Vie: 09:00 – 20:00<br>Sáb: 09:00 – 17:00</span>
+              </div>
+              <div class="fcon-item">
+                <i class="fas fa-phone-alt"></i>
+                <span>+54 11 5555-9999</span>
+              </div>
+              <div class="fcon-item">
+                <i class="fas fa-envelope"></i>
+                <span>hola@maisonnoir.com.ar</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container-xl">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <p class="footer-copy">© 2024 Maison Noir. Todos los derechos reservados.</p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <a href="#" class="footer-legal">Privacidad</a>
+            <a href="#" class="footer-legal ms-3">Términos</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ░░ BACK TO TOP ░░ -->
+  <a href="#inicio" class="back-top" id="backTop" aria-label="Volver arriba">
+    <i class="fas fa-chevron-up"></i>
+  </a>
+
+  <!-- ░░ WHATSAPP BUTTON ░░ -->
+  <a
+    href="https://wa.me/5491155559999?text=Hola%20Maison%20Noir%2C%20quiero%20reservar%20un%20turno."
+    class="whatsapp-btn"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar por WhatsApp"
+  >
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">¿Hablamos por WhatsApp?</span>
+  </a>
+
+  <!-- ░░ SCRIPTS ░░ -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
+
+  <script>
+  /* ── PRELOADER ── */
+  window.addEventListener('load', () => {
+    const pre = document.getElementById('preloader');
+    setTimeout(() => {
+      pre.classList.add('done');
+      setTimeout(() => pre.remove(), 700);
+      initHeroAnim();
+    }, 900);
+  });
+
+  /* ── CUSTOM CURSOR ── */
+  const dot  = document.getElementById('cursorDot');
+  const ring = document.getElementById('cursorRing');
+  let mx = 0, my = 0, rx = 0, ry = 0;
+  document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+  (function loop() {
+    rx += (mx - rx) * 0.12;
+    ry += (my - ry) * 0.12;
+    dot.style.transform  = `translate(${mx}px,${my}px) translate(-50%,-50%)`;
+    ring.style.transform = `translate(${rx}px,${ry}px) translate(-50%,-50%)`;
+    requestAnimationFrame(loop);
+  })();
+  document.querySelectorAll('a,button,[class*="card"],.gitem').forEach(el => {
+    el.addEventListener('mouseenter', () => { dot.classList.add('hovered'); ring.classList.add('hovered'); });
+    el.addEventListener('mouseleave', () => { dot.classList.remove('hovered'); ring.classList.remove('hovered'); });
+  });
+
+  /* ── NAVBAR SCROLL ── */
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+    document.getElementById('backTop').classList.toggle('visible', window.scrollY > 400);
+  }, { passive: true });
+
+  /* ── GSAP HERO ── */
+  function initHeroAnim() {
+    gsap.registerPlugin(ScrollTrigger);
+    const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+    tl.fromTo('#heroEyebrow', { opacity:0, y:20 }, { opacity:1, y:0, duration:.7 })
+      .fromTo('#heroScript',  { opacity:0, y:40 }, { opacity:1, y:0, duration:.9 }, '-=.3')
+      .fromTo('#heroBlock1',  { opacity:0, y:50 }, { opacity:1, y:0, duration:.8 }, '-=.6')
+      .fromTo('#heroBlock2',  { opacity:0, y:50 }, { opacity:1, y:0, duration:.8 }, '-=.6')
+      .fromTo('#heroSub',     { opacity:0, y:30 }, { opacity:1, y:0, duration:.7 }, '-=.4')
+      .fromTo('#heroActions', { opacity:0, y:20 }, { opacity:1, y:0, duration:.6 }, '-=.4')
+      .fromTo('#scrollHint',  { opacity:0 },       { opacity:1, duration:.5 },       '-=.2')
+      .fromTo('.hero-stats-bar', { opacity:0, y:20 }, { opacity:1, y:0, duration:.6 }, '-=.3');
+
+    /* Parallax hero bg */
+    gsap.to('.hero-bg-img', {
+      yPercent: 25,
+      ease: 'none',
+      scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true }
+    });
+
+    /* Parallax booking bg */
+    gsap.to('.booking-bg-img', {
+      yPercent: 20,
+      ease: 'none',
+      scrollTrigger: { trigger: '.booking-sec', start: 'top bottom', end: 'bottom top', scrub: true }
+    });
+  }
+
+  /* ── AOS ── */
+  AOS.init({ once: true, offset: 60, duration: 800 });
+
+  /* ── SWIPER ── */
+  new Swiper('.testi-swiper', {
+    loop: true,
+    slidesPerView: 1,
+    spaceBetween: 32,
+    autoplay: { delay: 5500, disableOnInteraction: false },
+    pagination: { el: '.testi-pagination', clickable: true },
+    breakpoints: {
+      768:  { slidesPerView: 2 },
+      1200: { slidesPerView: 3 }
+    }
+  });
+
+  /* ── COUNT-UP ── */
+  function countUp(el) {
+    const target = +el.dataset.count;
+    const duration = 2000;
+    const step = 16;
+    const increment = target / (duration / step);
+    let current = 0;
+    const timer = setInterval(() => {
+      current = Math.min(current + increment, target);
+      el.textContent = target >= 1000
+        ? (current / 1000).toFixed(1) + 'K'
+        : Math.round(current);
+      if (current >= target) clearInterval(timer);
+    }, step);
+  }
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        countUp(e.target);
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('.stat-num').forEach(el => io.observe(el));
+
+  /* ── SMOOTH SCROLL ── */
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (!target) return;
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      const bs = bootstrap.Collapse.getInstance(document.getElementById('navMenu'));
+      if (bs) bs.hide();
+    });
+  });
+
+  /* ── BOOKING FORM ── */
+  document.querySelector('.booking-form').addEventListener('submit', e => {
+    e.preventDefault();
+    const btn = e.target.querySelector('button[type="submit"] span');
+    btn.textContent = 'Solicitud enviada ✓';
+    setTimeout(() => btn.textContent = 'Solicitar Turno', 3000);
+  });
+  </script>
+</body>
+</html>
